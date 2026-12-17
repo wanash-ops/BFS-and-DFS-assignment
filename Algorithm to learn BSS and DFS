@@ -1,0 +1,33 @@
+ALGORITHM BFS(Graph, Start)
+
+1. Create an empty queue Q.
+2. Mark all vertices as NOT VISITED.
+3. Mark Start as VISITED.
+4. Insert Start into queue Q.
+
+5. WHILE Q is not empty DO
+      a. Remove the front vertex from Q.
+      b. Print the removed vertex.
+
+      c. FOR each neighbour of the removed vertex DO
+            IF neighbour is NOT VISITED THEN
+                Mark neighbour as VISITED.
+                Insert neighbour into Q.
+         END FOR
+   END WHILE
+
+6. STOP.
+
+
+ALGORITHM DFS(Graph, Vertex)
+
+1. Mark Vertex as VISITED.
+2. Print Vertex.
+
+3. FOR each neighbour of Vertex DO
+      IF neighbour is NOT VISITED THEN
+          DFS(Graph, neighbour).
+      END IF
+   END FOR
+
+4. STOP.
